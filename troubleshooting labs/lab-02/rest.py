@@ -2,7 +2,7 @@
 import os, signal, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from _common import SERVICE_NAME, require_root, run
+from _common import SERVICE_NAME, require_root, run  # pyright: ignore[reportMissingImports]
 
 PID_FILE = Path("/var/lib/lab-backups/lab-02/rogue.pid")
 

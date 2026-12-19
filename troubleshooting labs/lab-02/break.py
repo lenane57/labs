@@ -2,7 +2,7 @@
 import subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from _common import SERVICE_NAME, is_port_open, require_root, run
+from _common import SERVICE_NAME, is_port_open, require_root, run  # type: ignore
 
 PID_FILE = Path("/var/lib/lab-backups/lab-02/rogue.pid")
 

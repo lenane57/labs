@@ -75,17 +75,21 @@ walkthroughs live strictly in the separate solutions/ directory.
 .
 
 .
+
+```text
+.
 ├── labs/
-│ ├── \_common.py # Shared root, service, backup, and mongosh helpers
-│ ├── lab-01/
-│ │ ├── prompt.md # Customer ticket / symptom only (no spoilers)
-│ │ ├── break.py # Idempotent fault injection
-│ │ ├── check.py # Verifies the root cause is actually resolved
-│ │ ├── reset.py # Clean rollback to baseline
-│ │ └── solution.md # Root cause & walkthrough (spoilers!)
-│ ├── lab-02/ ... lab-11/
-├── docker-compose.yml # 3-node MongoDB / PSMDB replica set (rs0)
-└── README.txt
+│   ├── _common.py          # Shared root, service, backup, and mongosh helpers
+│   ├── lab-01/
+│   │   ├── prompt.md       # Customer ticket / symptom only (no spoilers)
+│   │   ├── break.py        # Idempotent fault injection
+│   │   ├── check.py        # Verifies the root cause is actually resolved
+│   │   ├── reset.py        # Clean rollback to baseline
+│   │   └── solution.md     # Root cause & walkthrough (spoilers!)
+│   └── lab-02/ ... lab-11/
+├── docker-compose.yml      # 3-node MongoDB / PSMDB replica set (rs0)
+└── README.md
+```
 
 ---
 

@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from _common import MONGOD_CONF, SERVICE_NAME, is_port_open, is_service_active, run
+from _common import MONGOD_CONF, SERVICE_NAME, is_port_open, is_service_active, run  # pyright: ignore[reportMissingImports]
 
 def main() -> None:
     test = run(["mongod", "--config", str(MONGOD_CONF), "--test"], check=False)

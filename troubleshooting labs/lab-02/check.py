@@ -2,7 +2,7 @@
 import subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from _common import SERVICE_NAME, is_port_open, is_service_active, run
+from _common import SERVICE_NAME, is_port_open, is_service_active, run  # type: ignore
 
 def main() -> None:
     ok = True
