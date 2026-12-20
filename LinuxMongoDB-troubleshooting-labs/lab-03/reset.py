@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from _common import MONGOD_CONF, SERVICE_NAME, require_root, restore_file, run  # pyright: ignore[reportMissingImports]
+from _common import MONGOD_CONF, SERVICE_NAME, require_root, restore_file, run 
 
 def main() -> None:
     require_root()
