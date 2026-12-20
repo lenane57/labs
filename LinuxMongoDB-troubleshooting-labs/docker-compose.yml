@@ -9,6 +9,12 @@ services:
       - mongo1_data:/data/db
     networks:
       - mongo-lab-net
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 65535
+        hard: 65535
+    pids_limit: 4096
     healthcheck:
       test:
         ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
@@ -26,6 +32,12 @@ services:
       - mongo2_data:/data/db
     networks:
       - mongo-lab-net
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 65535
+        hard: 65535
+    pids_limit: 4096
     healthcheck:
       test:
         ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
@@ -43,6 +55,12 @@ services:
       - mongo3_data:/data/db
     networks:
       - mongo-lab-net
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 65535
+        hard: 65535
+    pids_limit: 4096
     healthcheck:
       test:
         ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
