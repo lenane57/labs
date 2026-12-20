@@ -121,6 +121,24 @@ Only open solution.md after you have attempted triage.
 
 ---
 
+Docker Replica Set Setup (Labs 08–10)
+
+These labs run against a 3-node MongoDB replica set (rs0) exposed on host ports 27018–27020 so it won't conflict with the native mongod service on 27017 used by the Ubuntu VM labs.
+
+Start the cluster:
+
+docker compose up -d
+
+Verify rs0 is healthy (1 PRIMARY, 2 SECONDARY):
+
+docker exec mongo-lab-rs1 mongosh --quiet --eval "rs.status().members.map(m => ({name: m.name, state: m.stateStr}))"
+
+Reset to a clean baseline anytime:
+
+docker compose down -v && docker compose up -d
+
+---
+
 SCENARIO INDEX (SPOILERS BELOW — DO NOT READ BEFORE PRACTICING)
 
 ---
