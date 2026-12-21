@@ -173,7 +173,7 @@ REQUIREMENTS
 
 - Ubuntu Linux VM (for lab-01 through lab-07, and lab-11)
 
-- Python 3 (standard library only—no extra pip packages required)
+- Python 3 (pymongo)
 
 - MongoDB (mongod) & mongosh
 
